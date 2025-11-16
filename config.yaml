@@ -1,0 +1,4 @@
+interval: 10
+providers:
+  - name: OpenAI
+    url: https://status.openai.com/feed.rss
